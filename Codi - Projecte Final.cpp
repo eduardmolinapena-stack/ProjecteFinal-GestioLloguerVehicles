@@ -274,6 +274,61 @@ private:
     vector<Empleat> empleats;
     vector<LloguerFisic> lloguersFisics;
     vector<LloguerOnline> lloguersOnline;
+
+    bool vehicleDisponible(string matricula)
+    {
+        for (int i = 0; i < cotxes.size(); i++)
+        {
+            if (cotxes[i].getMatricula() == matricula)
+            {
+                if (!vehicleOcupat(matricula))
+                {
+                    return true;
+                }
+            }
+        }
+
+        for (int i = 0; i < motos.size(); i++)
+        {
+            if (motos[i].getMatricula() == matricula)
+            {
+                if (!vehicleOcupat(matricula))
+                {
+                    return true;
+                }
+            }
+        }
+
+        return false;
+    }
+
+    bool vehicleOcupat(string matricula)
+    {
+        for (int i = 0; i < lloguersFisics.size(); i++)
+        {
+            if (lloguersFisics[i].getMatricula() == matricula)
+            {
+                if (lloguersFisics[i].isActiu())
+                {
+                    return true;
+                }
+            }
+        }
+
+        for (int i = 0; i < lloguersOnline.size(); i++)
+        {
+            if (lloguersOnline[i].getMatricula() == matricula)
+            {
+                if (lloguersOnline[i].isActiu())
+                {
+                    return true;
+                }
+            }
+        }
+
+        return false;
+    }
+
 public:
     Empresa()
     {
@@ -315,14 +370,60 @@ public:
         }
     }
 
-    void crearLloguerFisic(string DNI, string matricula, string dataInici, string dataFinal, Empleat empleat)
+    void crearLloguerFisic(Client dadesClient, string matricula, int dies, Empleat empleat)
     {
+        if (dies <= 0)
+        {
+            cout << "Error: els dies han de ser superiors a 0." << endl;
+            return;
+        }
 
+        if (!vehicleDisponible(matricula))
+        {
+            if (vehicleOcupat(matricula))
+            {
+                cout << "Error: aquest vehicle ja esta ocupat." << endl;
+            }
+            else
+            {
+                cout << "Error: no existeix cap vehicle amb aquesta matricula." << endl;
+            }
+
+            return;
+        }
+
+        LloguerFisic lloguer(dies, dadesClient, matricula, empleat);
+        lloguersFisics.push_back(lloguer);
+
+        cout << "Lloguer fisic creat correctament." << endl;
     }
 
-    void crearLloguerOnline(string DNI, string matricula, string dataInici, string dataFinal)
+    void crearLloguerOnline(Client dadesClient, string matricula, int dies)
     {
+        if (dies <= 0)
+        {
+            cout << "Error: els dies han de ser superiors a 0." << endl;
+            return;
+        }
 
+        if (!vehicleDisponible(matricula))
+        {
+            if (vehicleOcupat(matricula))
+            {
+                cout << "Error: aquest vehicle ja esta ocupat." << endl;
+            }
+            else
+            {
+                cout << "Error: no existeix cap vehicle amb aquesta matricula." << endl;
+            }
+
+            return;
+        }
+
+        LloguerOnline lloguer(dies, dadesClient, matricula);
+        lloguersOnline.push_back(lloguer);
+
+        cout << "Lloguer online creat correctament." << endl;
     }
 
     void registrarDevolucio(string matricula)
@@ -345,3 +446,8 @@ public:
 
     }
 };
+
+int main()
+{
+
+}
