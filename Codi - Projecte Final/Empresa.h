@@ -30,7 +30,7 @@ public:
 
     void afegirMoto(Moto moto);
 
-    void consultarVehicles();
+    void consultarVehicles(string matricula);
 
     void afegirEmpleat(Empleat empleat);
 
@@ -38,7 +38,7 @@ public:
 
     void crearLloguerOnline();
 
-    void registrarDevolucio();
+    void registrarDevolucio(string matricula);
 
     void consultarVehiclesDisponibles();
 
