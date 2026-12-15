@@ -1,0 +1,22 @@
+# Visual Studio and C++ build artifacts
+**/.vs/
+**/x64/
+**/Debug/
+**/Release/
+**/ipch/
+**/*.vcxproj.user
+*.obj
+*.ilk
+*.pdb
+*.ipch
+*.tlog
+*.lastbuildstate
+*.recipe
+*.vsidx
+*.suo
+*.opendb
+*.db-shm
+*.db-wal
+*.d.json
+*.module.json
+*.command
