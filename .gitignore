@@ -1,0 +1,22 @@
+# Archivos temporales de Visual Studio y compilación
+**/.vs/
+**/x64/
+**/Debug/
+**/Release/
+**/ipch/
+**/*.vcxproj.user
+*.obj
+*.ilk
+*.pdb
+*.ipch
+*.tlog
+*.lastbuildstate
+*.recipe
+*.vsidx
+*.suo
+*.opendb
+*.db-shm
+*.db-wal
+*.d.json
+*.module.json
+*.command

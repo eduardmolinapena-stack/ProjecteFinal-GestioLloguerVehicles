@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="Archivos de origen">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Archivos de recursos">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Archivos del proyecto">
+      <UniqueIdentifier>{2C00C8B2-4D09-4E56-A260-61CBF066D9E7}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;h;hh;hpp;hxx;h++;hm;inl;inc;ipp</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Codi - Projecte Final.cpp">
+      <Filter>Archivos del proyecto</Filter>
+    </ClCompile>
+    <ClCompile Include="Client.cpp">
+      <Filter>Archivos del proyecto</Filter>
+    </ClCompile>
+    <ClCompile Include="Vehicle.cpp">
+      <Filter>Archivos del proyecto</Filter>
+    </ClCompile>
+    <ClCompile Include="Cotxe.cpp">
+      <Filter>Archivos del proyecto</Filter>
+    </ClCompile>
+    <ClCompile Include="Moto.cpp">
+      <Filter>Archivos del proyecto</Filter>
+    </ClCompile>
+    <ClCompile Include="Empleat.cpp">
+      <Filter>Archivos del proyecto</Filter>
+    </ClCompile>
+    <ClCompile Include="Lloguer.cpp">
+      <Filter>Archivos del proyecto</Filter>
+    </ClCompile>
+    <ClCompile Include="LloguerFisic.cpp">
+      <Filter>Archivos del proyecto</Filter>
+    </ClCompile>
+    <ClCompile Include="LloguerOnline.cpp">
+      <Filter>Archivos del proyecto</Filter>
+    </ClCompile>
+    <ClCompile Include="Empresa.cpp">
+      <Filter>Archivos del proyecto</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Client.h">
+      <Filter>Archivos del proyecto</Filter>
+    </ClInclude>
+    <ClInclude Include="Vehicle.h">
+      <Filter>Archivos del proyecto</Filter>
+    </ClInclude>
+    <ClInclude Include="Cotxe.h">
+      <Filter>Archivos del proyecto</Filter>
+    </ClInclude>
+    <ClInclude Include="Moto.h">
+      <Filter>Archivos del proyecto</Filter>
+    </ClInclude>
+    <ClInclude Include="Empleat.h">
+      <Filter>Archivos del proyecto</Filter>
+    </ClInclude>
+    <ClInclude Include="Lloguer.h">
+      <Filter>Archivos del proyecto</Filter>
+    </ClInclude>
+    <ClInclude Include="LloguerFisic.h">
+      <Filter>Archivos del proyecto</Filter>
+    </ClInclude>
+    <ClInclude Include="LloguerOnline.h">
+      <Filter>Archivos del proyecto</Filter>
+    </ClInclude>
+    <ClInclude Include="Empresa.h">
+      <Filter>Archivos del proyecto</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
