@@ -11,7 +11,6 @@ private:
     string cognoms;
     string DNI;
     string telefon;
-    int edat;
 
 public:
     Empleat(string nom, string cognoms, string DNI, string telefon);

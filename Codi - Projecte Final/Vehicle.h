@@ -23,5 +23,4 @@ public:
     string getModel();
 
 };
-
 #endif

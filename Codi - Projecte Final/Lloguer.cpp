@@ -3,43 +3,39 @@
 using namespace std;
 
 Lloguer::Lloguer(int dies, string tipusModalitat, Client dadesClient, string matriculaVehicle)
-        : diesLloguer(dies), actiu(true), modalitat(tipusModalitat),
-        client(dadesClient), matricula(matriculaVehicle)
-{
-
-    }
+: diesLloguer(dies), actiu(true), modalitat(tipusModalitat), client(dadesClient), matricula(matriculaVehicle){}
 
 void Lloguer::registrarDevolucio()
 {
-        actiu = false;
-    }
+    actiu = false;
+}
 
 double Lloguer::calcularPreuTotal(double preuDia)
 {
-        return diesLloguer * preuDia;
-    }
+    return diesLloguer * preuDia;
+}
 
 string Lloguer::getModalitat()
 {
-        return modalitat;
-    }
+    return modalitat;
+}
 
 int Lloguer::getDies()
 {
-        return diesLloguer;
-    }
+    return diesLloguer;
+}
 
 bool Lloguer::isActiu()
 {
-        return actiu;
-    }
+    return actiu;
+}
 
 Client Lloguer::getClient()
 {
-        return client;
-    }
+    return client;
+}
 
 string Lloguer::getMatricula()
 {
-        return matricula;
-    }
+    return matricula;
+}

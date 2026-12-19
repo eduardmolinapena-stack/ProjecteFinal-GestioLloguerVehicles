@@ -3,22 +3,19 @@
 using namespace std;
 
 Vehicle::Vehicle(string matricula, string marca, string model)
-        : matricula(matricula), marca(marca), model(model)
-{
-
-    }
+: matricula(matricula), marca(marca), model(model){}
 
 string Vehicle::getMatricula()
 {
-        return matricula;
-    }
+    return matricula;
+}
 
 string Vehicle::getMarca()
 {
-        return marca;
-    }
+    return marca;
+}
 
 string Vehicle::getModel()
 {
-        return model;
-    }
+    return model;
+}

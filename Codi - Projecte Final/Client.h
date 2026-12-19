@@ -23,5 +23,4 @@ public:
     bool potFerLloguer();
     void mostrarDades();
 };
-
 #endif

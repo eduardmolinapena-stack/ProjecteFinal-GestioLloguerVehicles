@@ -33,5 +33,4 @@ public:
     string getMatricula();
 
 };
-
 #endif

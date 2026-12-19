@@ -3,22 +3,19 @@
 using namespace std;
 
 Moto::Moto(string matricula, string marca, string model, int cilindrada, double preuDia)
-        : Vehicle(matricula, marca, model), cilindrada(cilindrada), preuDia(preuDia)
-{
-
-    }
+: Vehicle(matricula, marca, model), cilindrada(cilindrada), preuDia(preuDia){}
 
 double Moto::calcularPreuDia()
 {
-        return preuDia;
-    }
+	return preuDia;
+}
 
 int Moto::getCilindrada()
 {
-        return cilindrada;
-    }
+	return cilindrada;
+}
 
 double Moto::getPreuDia()
 {
-        return preuDia;
-    }
+	return preuDia;
+}

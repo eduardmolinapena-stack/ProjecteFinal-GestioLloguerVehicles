@@ -16,5 +16,4 @@ public:
     Empleat getEmpleat();
 
 };
-
 #endif

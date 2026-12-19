@@ -12,5 +12,4 @@ public:
     LloguerOnline(int diesLloguer, Client dadesClient, string matriculaVehicle);
 
 };
-
 #endif

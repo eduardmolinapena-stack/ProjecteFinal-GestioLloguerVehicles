@@ -3,27 +3,24 @@
 using namespace std;
 
 Empleat::Empleat(string nom, string cognoms, string DNI, string telefon)
-        : nom(nom), cognoms(cognoms), DNI(DNI), telefon(telefon)
-{
-
-    }
+: nom(nom), cognoms(cognoms), DNI(DNI), telefon(telefon){}
 
 string Empleat::getNom()
 {
-        return nom;
-    }
+    return nom;
+}
 
 string Empleat::getCognoms()
 {
-        return cognoms;
-    }
+    return cognoms;
+}
 
 string Empleat::getDNI()
 {
-        return DNI;
-    }
+    return DNI;
+}
 
 string Empleat::getTelefon()
 {
-        return telefon;
-    }
+    return telefon;
+}

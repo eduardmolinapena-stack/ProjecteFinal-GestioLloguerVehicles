@@ -3,10 +3,7 @@
 using namespace std;
 
 Client::Client(string nom, string cognoms, string DNI, string telefon, int edat)
-    : nom(nom), cognoms(cognoms), DNI(DNI), telefon(telefon), edat(edat)
-{
-
-}
+: nom(nom), cognoms(cognoms), DNI(DNI), telefon(telefon), edat(edat){}
 
 string Client::getNom()
 {
